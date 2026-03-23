@@ -1,0 +1,98 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f4f6f9;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+padding:15px 40px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+.home{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 60px;
+}
+
+.home-text{
+max-width:500px;
+}
+
+.home-text h1{
+font-size:40px;
+}
+
+.home-text span{
+color:#4CAF50;
+}
+
+.btn{
+background:#4CAF50;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:6px;
+display:inline-block;
+margin-top:20px;
+}
+
+.home-img img{
+width:300px;
+border-radius:20px;
+}
+
+section{
+padding:60px;
+text-align:center;
+}
+
+.skill-container{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.skill{
+background:white;
+padding:10px 20px;
+border-radius:20px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.projects .project{
+background:white;
+margin:15px auto;
+padding:20px;
+max-width:500px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:white;
+margin-top:30px;
+}
